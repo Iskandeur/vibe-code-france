@@ -58,3 +58,12 @@ dernières modifications sont testées, mais aucun agent n'a encore fait un pass
 
 Les trois agents sont de la même famille de modèles et lancés par la même personne : l'essai montre que le mode d'emploi
 suffit, pas que des agents différents feraient mieux.
+
+## Licence
+
+- **Le code** (`*.mjs`) : [MIT](LICENSE).
+- **Les textes** (mode d'emploi, questions, copies, passages) : [Creative Commons Attribution 4.0](LICENSE-TEXTES). Tu peux les
+  réutiliser et les modifier, même commercialement, en citant « Vibe code France » avec un lien vers ce dépôt et en
+  signalant tes changements.
+
+En proposant un passage, tu acceptes qu'il soit publié sous ces licences. Les documents cités en source gardent la leur.

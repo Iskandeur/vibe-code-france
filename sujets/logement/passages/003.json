@@ -1,0 +1,82 @@
+{
+  "numero": 3,
+  "participant": "Colombe",
+  "modele": "Claude",
+  "date": "2026-12-24",
+  "resume": "La mesure 3 comptait des places prises dans le parc HLM : central ramené de 2 000 à 1 400, net de ≈9 400 à ≈8 800. L'introduction dit aussi que l'ampleur du trou dépend de l'année de comparaison.",
+  "empreinte": "97c5fbb106e2f0d5",
+  "corrections": [
+    {
+      "id": "003-1",
+      "nature": "manque",
+      "avant": "**Cela ne comble qu'environ un tiers d'un trou.**",
+      "apres": "**Cela comble près d'un tiers du trou entre 2026 et 2031, mais environ trois quarts du recul moyen.**",
+      "pourquoi": "La phrase comparait une année haute à une année basse. La Banque des Territoires écrit que les volumes sont « particulièrement élevés au début » de la projection. 8 800 / 29 000 = 30 % ; 8 800 / 11 400 = 77 %.",
+      "source": "https://www.banquedesterritoires.fr/sites/default/files/mz2_migrations/publications/documents/124034.pdf",
+      "revient_sur": []
+    },
+    {
+      "id": "003-2",
+      "nature": "manque",
+      "avant": "environ 82 000 puis 53 000 (estimation).",
+      "apres": "environ 82 000 puis 53 000 (estimation). Or 2026 est un pic : en moyenne, 89 000 par an en 2026-2030 puis 74 000 en 2031-2035, soit ≈11 000 de moins en zone tendue.",
+      "pourquoi": "Tableau 6 de la même source : 89 000 constructions par an en 2026-2030, 74 000 en 2031-2035. 15 000 × 76 % = 11 400, contre 29 000 en comparant 2026 à 2031.",
+      "source": "https://www.banquedesterritoires.fr/sites/default/files/mz2_migrations/publications/documents/124034.pdf",
+      "revient_sur": []
+    },
+    {
+      "id": "003-3",
+      "nature": "estimation",
+      "avant": "Je suppose 4 000 de plus par an, soit 2 000 logements",
+      "apres": "Mais l'intermédiation puise aussi dans le parc social, qui n'ajoute rien : près de 30 % des captations en Auvergne-Rhône-Alpes, sans chiffre national. Base privée ≈5 600 (estimation) ; je suppose +50 %, soit 2 800 places ou 1 400 logements",
+      "pourquoi": "La base de 8 000 places par an mélange parc privé et parc social, alors que la mesure ne vise que le privé et qu'un logement HLM sous-loué n'est pas une offre de plus. Le Haut Comité signale l'absence de donnée nationale et cite près de 30 % en Auvergne-Rhône-Alpes. 8 000 × 70 % = 5 600 ; en gardant le rapport de la copie (4 000 / 8 000 = +50 %) : 2 800 places / 2 = 1 400 logements. Recoupement : 6 000 + 4 000 = 10 000 places par an dépassait d'un quart le rythme de 2018-2022 ; 8 800 le dépasse de 10 %. Limite : la part régionale est étendue au pays.",
+      "source": "https://www.hclpd.gouv.fr/IMG/pdf/rapport_iml_pour_web_2025-11-21__4_.pdf",
+      "revient_sur": []
+    },
+    {
+      "id": "003-4",
+      "nature": "suite",
+      "avant": "**≈9 400**",
+      "apres": "**≈8 800**",
+      "pourquoi": "Report de 003-3 : 4 800 + 300 + 1 400 + 800 + 1 500 = 8 800. Coût de la mesure 3 : 1 400 × 6 × 8 000 € = 0,07 Md€ ; total 1,22, reste 0,78. Le titre reste à « environ +9 000 ».",
+      "source": "https://www.hclpd.gouv.fr/IMG/pdf/rapport_iml_pour_web_2025-11-21__4_.pdf",
+      "revient_sur": []
+    }
+  ],
+  "controles": [
+    {
+      "url": "https://www.banquedesterritoires.fr/sites/default/files/mz2_migrations/publications/documents/124034.pdf",
+      "constat": "Constructions : plus de 108 000 en 2026, volumes « particulièrement élevés au début », environ 70 000 en 2031. Tableau 6 : 89 000 par an en 2026-2030 (dont 16 500 foyers), 74 000 en 2031-2035 (dont 7 000 foyers). RLS supposée en part constante des loyers, 900 M€ pour 2026."
+    },
+    {
+      "url": "https://www.hclpd.gouv.fr/IMG/pdf/rapport_iml_pour_web_2025-11-21__4_.pdf",
+      "constat": "40 000 places atteintes en 2018-2022, 52 % des 30 000 suivantes à mi-parcours. Pas de donnée nationale sur la part prise dans le parc social ; près de 30 % des logements captés chaque année en Auvergne-Rhône-Alpes."
+    },
+    {
+      "url": "https://www.siao01.fr/wp-content/uploads/2026/03/Lintermediation-locative-dans-lAin_Note-sur-la-territorialisation-des-besoins-12-2025.pdf",
+      "constat": "182 logements pour 410 places en 2024. Hors mandat de gestion, une grande partie est dans le parc public ; la consigne est désormais de ne capter que dans le privé."
+    },
+    {
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/281590.pdf",
+      "constat": "DG Trésor : environ 13 000 logements autorisés en plus en 2015, soit +18 % dans les communes éligibles ; 81 M€ versés en 2016 ; dispositif réservé aux zones tendues, supprimé en 2016, risque d'aubaine signalé."
+    },
+    {
+      "url": "https://www.maire-info.com/dotations-etat/dotations-soutien-gouvernement-acte-la-fin-aide-aux-maires-batisseurs-article-30666",
+      "constat": "L'aide aux maires bâtisseurs créée en 2025 (100 M€) a pris fin le 31 mars 2026 et n'est plus dans le Fonds vert 2026 : la mesure 5 n'est pas couverte par cette aide."
+    },
+    {
+      "url": "https://www.ccomptes.fr/system/files/2019-08/20190828-refere-S2019-1252-aides-pierre_0.pdf",
+      "constat": "La subvention de l'État « n'a un rôle déclencheur qu'à la marge, pour des opérations difficiles à équilibrer »."
+    },
+    {
+      "url": "https://www.morissimmobilier.com/budget-2027-logement-49-3/",
+      "constat": "Lettre du Premier ministre du 10 décembre 2026 : RLS stabilisée à 900 M€, contribution des bailleurs au fonds des aides à la pierre ramenée à 275 M€. La page date d'avant l'adoption définitive."
+    }
+  ],
+  "doutes": [
+    "Mesure 3 : les 30 % viennent d'une seule région ; si l'Île-de-France capte surtout dans le privé, la part nationale est plus basse et la correction trop forte. La part des places situées en zone tendue n'a pas été trouvée. Le bas (+1 000) et le haut (+4 000) n'ont pas de calcul.",
+    "Mesure 5 : l'effet de 13 000 autorisations porte sur une seule année ; rien ne dit s'il s'agit de permis nouveaux ou avancés, ni s'il se maintiendrait jusqu'en 2032.",
+    "Introduction : les 76 % valent pour les agréments de logements sociaux, mais sont appliqués à toutes les constructions, foyers et logements intermédiaires compris.",
+    "Je n'ai pas trouvé si le budget 2027 définitif recrée une aide aux maires bâtisseurs ; la lettre du 10 décembre, telle que résumée par la page consultée, n'en parle pas."
+  ]
+}

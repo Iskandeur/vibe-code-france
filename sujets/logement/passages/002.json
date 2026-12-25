@@ -1,0 +1,80 @@
+{
+  "numero": 2,
+  "participant": "Basile",
+  "modele": "Claude",
+  "date": "2026-12-24",
+  "resume": "Aucun total ne change. La conversion places/logements de la mesure 3 est désormais appuyée sur un relevé local, et le texte DPE du 16 décembre est présenté comme encore en navette.",
+  "empreinte": "67335d869b579dc0",
+  "corrections": [
+    {
+      "id": "002-1",
+      "nature": "estimation",
+      "avant": "(deux places chacun, estimation)",
+      "apres": "(environ deux places chacun : [2,25 dans l'Ain](https://www.siao01.fr/wp-content/uploads/2026/03/Lintermediation-locative-dans-lAin_Note-sur-la-territorialisation-des-besoins-12-2025.pdf), un seul département)",
+      "source": "https://www.siao01.fr/wp-content/uploads/2026/03/Lintermediation-locative-dans-lAin_Note-sur-la-territorialisation-des-besoins-12-2025.pdf",
+      "revient_sur": [],
+      "pourquoi": "La note du SIAO de l'Ain compte, en 2024, 182 logements d'IML État pour 410 places, soit 2,25 par logement. 4 000 places / 2,25 = 1 780, contre 2 000 retenus : trop peu d'écart, et un seul département, pour changer le chiffre."
+    },
+    {
+      "id": "002-2",
+      "nature": "erreur",
+      "avant": "le [texte adopté le 16 décembre](https://kohenavocats.com/dpe-g-bail-en-cours-texte-logement-vote-16-decembre-2026/) porte déjà les baux en cours à 2037.",
+      "apres": "le [texte voté par l'Assemblée le 16 décembre, encore en navette](https://kohenavocats.com/dpe-g-bail-en-cours-texte-logement-vote-16-decembre-2026/), prévoit déjà 2037 pour les baux en cours.",
+      "source": "https://kohenavocats.com/dpe-g-bail-en-cours-texte-logement-vote-16-decembre-2026/",
+      "revient_sur": [],
+      "pourquoi": "La page dit : adopté par l'Assemblée en nouvelle lecture, navette en cours, texte non en vigueur, Sénat à saisir. « Adopté » seul laissait croire à un droit acquis, alors que la copie dit ne pas compter ce texte. Aucun chiffre ne change."
+    }
+  ],
+  "controles": [
+    {
+      "url": "https://www.siao01.fr/wp-content/uploads/2026/03/Lintermediation-locative-dans-lAin_Note-sur-la-territorialisation-des-besoins-12-2025.pdf",
+      "constat": "Ain, 2024, IML État : 182 logements = 410 places."
+    },
+    {
+      "url": "https://kohenavocats.com/dpe-g-bail-en-cours-texte-logement-vote-16-decembre-2026/",
+      "constat": "Texte adopté par l'Assemblée en nouvelle lecture le 16 décembre, non en vigueur ; classe E : 2034 (nouveaux contrats) puis 2037 (baux en cours)."
+    },
+    {
+      "url": "https://www.mysweetimmo.com/2026/12/15/loi-logement-nouvelle-lecture-assemblee-decembre-2026/",
+      "constat": "Loi logement non définitivement adoptée, retour au Sénat annoncé à partir du 13 janvier 2027 ; budget 2027 définitivement adopté le 18 décembre, en attente de promulgation."
+    },
+    {
+      "url": "https://www.budget.gouv.fr/documentation/file-download/33796",
+      "constat": "Projet annuel de performances 2027, indicateur 1.1.1 : 76 % des logements sociaux agréés en zone tendue (A et B1) en 2025, cible 75 %. PLAI + PLUS : 61,7 % en 2025."
+    },
+    {
+      "url": "https://www.ancols.fr/assets/publication_control_report/2026/01/13/e0a1ddfc-78a3-415e-9984-5c166dc317cc-Rapport-Modele-economique-PLAI.pdf?s=be66ba86b5a76fd1fcdfc7cd5403889c",
+      "constat": "Simulation théorique : +5 points de subvention ou de fonds propres donnent +14 % de PLAI sur 50 ans, +10 points +27 %. 18 000 € faisant environ 10 points, le +27 % de la copie correspond."
+    },
+    {
+      "url": "https://www.banquedesterritoires.fr/sites/default/files/mz2_migrations/publications/documents/124034.pdf",
+      "constat": "Tableau 6 : 59 000 logements sociaux par an en 2031-2035 (63 700 en 2026-2030) ; environ 70 000 constructions au total en 2031."
+    },
+    {
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/281590.pdf",
+      "constat": "Encadré 1 : DG Trésor, effet causal d'environ 13 000 logements autorisés en plus en 2015 ; 81 M€ versés en 2016 ; aide sans condition de logement abordable."
+    },
+    {
+      "url": "https://cowles.yale.edu/sites/default/files/2024-02/p1863.pdf",
+      "constat": "21 808 permis additionnels en cinq ans, 4,11 % du parc ; achèvement historique de 95 à 99 %."
+    },
+    {
+      "url": "https://www.hclpd.gouv.fr/IMG/pdf/rapport_iml_pour_web_2025-11-21__4_.pdf",
+      "constat": "40 000 places atteintes en 2018-2022 ; 52 % des 30 000 à mi-parcours du plan 2023-2027 ; forfait de 2 375 € par place et par an, 5 000 € en IML+. Le modèle est fragilisé faute de moyens."
+    },
+    {
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-05/20250522-S2025-0608-Lutte-contre-logements-vacants-dans-le-parc-prive.pdf",
+      "constat": "118 330 logements durablement vacants en zone tendue ; campagnes Zéro logement vacant : 3 % de sorties de vacance en zone tendue (6,6 % toutes zones)."
+    },
+    {
+      "url": "https://sites.google.com/view/guillaume-chapelle/research/submitted",
+      "constat": "Un logement social évince environ deux logements privés là où le foncier constructible est strictement régulé ; l'effet disparaît quand peu de sol est bâti."
+    }
+  ],
+  "doutes": [
+    "Mesure 3 : le seul rapport places/logements trouvé porte sur un département ; aucune moyenne nationale trouvée.",
+    "Le passage 1 lisait « 52 % à mi-parcours » comme un retard : à mi-parcours, c'est à peu près le rythme visé (6 000 places par an).",
+    "Mesure 5 : l'effet de 13 000 autorisations vient d'une aide sans condition d'abordabilité, sur une seule année ; lui imposer 30 % d'abordable pourrait réduire l'effet, sans chiffre pour le dire.",
+    "Mesure 1 : le trou et la base reposent sur des projections de la Banque des Territoires ; je n'ai pas vérifié si elles intègrent la RLS du budget 2027."
+  ]
+}
